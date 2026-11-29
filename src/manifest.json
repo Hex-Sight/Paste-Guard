@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "HexSight Paste Guard",
+  "version": "0.2.0",
+  "description": "Asks before you paste a key, wallet words, a card number or a Social Security number into an AI chat.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://claude.ai/*",
+        "https://gemini.google.com/*",
+        "https://www.perplexity.ai/*"
+      ],
+      "js": ["detect-bip39.js", "detect-keys.js", "detect.js", "mask.js", "guard.js"],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+name: False alarm or miss
+description: Something was flagged that is fine, or something was missed.
+labels: [accuracy]
+body:
+  - type: markdown
+    attributes:
+      value: Never paste a real key, password or private data. Issues are public.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What happened?
+      options: [Flagged but fine, Should have been caught]
+    validations: { required: true }
+  - type: textarea
+    id: example
+    attributes:
+      label: Smallest example that shows it
+      description: Made-up values only.
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: "from the extensions page"

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem privately
+    url: https://github.com/Hex-Sight/paste-guard/security/advisories/new
+    about: Not public. Use this for anything that could leak data or be abused.
+  - name: Try HexSight on the web
+    url: https://hexsight.app
+    about: Free checks for sites, coins and AI tools.

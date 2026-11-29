@@ -1,0 +1,12 @@
+{
+  "name": "hexsight-paste-guard",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Paste Guard by HexSight: asks before a key or private number is pasted into an AI chat.",
+  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://hexsight.app/guard",
+  "scripts": {
+    "build": "node build.js",
+    "test": "node --test test/guard.test.js"
+  }
+}
