@@ -214,7 +214,7 @@ test("Paste with it hidden: the whole paste goes in as plain text with placehold
   assert.match(foot.textContent, /^Masked 1 key and 1 email\./);
   assert.match(foot.textContent, /cannot put values back/);
   const link = foot.children.find((c) => c.tagName === "A");
-  assert.strictEqual(link.attrs.href, "https://hexsight.vercel.app/guard");
+  assert.strictEqual(link.attrs.href, "https://hexsight.app/guard");
   assert.strictEqual(link.attrs.rel, "noopener noreferrer");
   assert.ok(!textOf(note).includes("AKIA") && !textOf(note).includes("dana.whitfield"), "the note never shows the values");
   win.flush();

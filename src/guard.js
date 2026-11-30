@@ -31,7 +31,7 @@
   // The note after "Paste with it hidden" stays up this long. The site address is the one the rest
   // of HexSight uses. The add-on only shows it as a link; it never loads it.
   var NOTE_MS = 4000;
-  var GUARD_PAGE = "https://hexsight.vercel.app/guard";
+  var GUARD_PAGE = "https://hexsight.app/guard";
 
   // A card number with no spaces or dashes and no card words near it could be an order or row
   // ID in pasted code, logs or a spreadsheet. The detector has already checked the card checksum
