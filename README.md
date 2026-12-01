@@ -3,7 +3,20 @@
 <h3 align="center">Paste Guard</h3>
 <p align="center">Stops a key before it lands in an AI chat.</p>
 
-<p align="center"><a href="https://hexsight.app/guard"><b>Get it at hexsight.app/guard</b></a></p>
+<p align="center">
+  <a href="https://hexsight.app/guard"><b>Get it</b></a> ·
+  <a href="src/manifest.json">Read the manifest</a> ·
+  <a href="https://hexsight.app">HexSight</a> ·
+  <a href="https://github.com/Hex-Sight/changelog">Changelog</a> ·
+  <a href="https://x.com/hexsightapp">X</a>
+</p>
+
+<p align="center">
+  <img src="assets/badge-version.png" height="28" alt="version 0.2.0">
+  <img src="assets/badge-permissions.png" height="28" alt="permissions: none">
+  <img src="assets/badge-network-calls.png" height="28" alt="network calls: none">
+  <img src="assets/badge-licence.png" height="28" alt="licence: free to use">
+</p>
 
 ---
 
